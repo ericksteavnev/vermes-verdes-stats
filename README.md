@@ -1,36 +1,46 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🏆 Vermes Verdes Stats
 
-## Getting Started
+Sistema web desenvolvido para acompanhar e organizar as informações de um campeonato, apresentando dados de partidas, resultados e classificação de forma prática e interativa.
 
-First, run the development server:
+## 🎯 Objetivo do projeto
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+O objetivo do projeto é criar uma aplicação web que facilite o acompanhamento de um campeonato, permitindo visualizar e organizar suas principais informações de maneira clara e dinâmica.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+O projeto foi desenvolvido como uma experiência prática de desenvolvimento, aplicando conhecimentos de programação, desenvolvimento web e organização de interfaces.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🛠️ Tecnologias utilizadas
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+* Next.js
+* TypeScript
+* CSS
+* React
+* Git e GitHub
 
-## Learn More
+## 💻 Funcionalidades
 
-To learn more about Next.js, take a look at the following resources:
+* Visualização das informações do campeonato;
+* Organização dos resultados;
+* Apresentação da classificação;
+* Interface web interativa;
+* Organização e apresentação dinâmica dos dados.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📚 Aprendizados
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Durante o desenvolvimento, foram aprimorados conhecimentos em desenvolvimento web utilizando Next.js, TypeScript e React.
 
-## Deploy on Vercel
+O projeto também contribuiu para o desenvolvimento da lógica de programação, organização de componentes, estruturação de interfaces e manipulação de informações dentro de uma aplicação web.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Além dos conhecimentos técnicos, a experiência ajudou a desenvolver habilidades de resolução de problemas, organização e aprendizado contínuo.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🚀 Projeto online
+
+O projeto está disponível para acesso através da Vercel.
+
+**Vermes Verdes Stats:**
+https://vermes-verdes-stats.vercel.app/
+
+## 👨‍💻 Autor
+
+**Erick Steavnev**
+
+Estudante de Análise e Desenvolvimento de Sistemas, interessado em desenvolvimento web e desenvolvimento de software.
